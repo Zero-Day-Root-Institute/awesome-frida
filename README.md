@@ -41,6 +41,7 @@ More info [here](http://www.frida.re/).
 * [frida-fs](https://github.com/nowsecure/frida-fs) - Create a stream from a filesystem resource.
 * [frida-push](https://github.com/AndroidTamer/frida-push) - Automatically `adb push` the correct frida-server matching your current frida installation.
 * [frida-definitions-generator](https://git.sr.ht/~yotam/frida-definitions-generator) - Generate TypeScript definitions for a given APK file or unpacked apk directory.
+* [frida-arkts-bridge](https://github.com/hx1997/frida-arkts-bridge) - JavaScript bridge for inspecting ArkTS modules, calling methods and tracing ArkTS calls on HarmonyOS with frida-hmos.
 
 <a name="projects" />
 
@@ -60,6 +61,7 @@ More info [here](http://www.frida.re/).
 - [easy-frida](https://github.com/tacesrever/easy-frida) - A tool for easily develop frida agent script/module when reversing, including some useful frida scripts.
 - [RoboDroid](https://github.com/cybersecsi/robodroid) - A tool for manage and deploy Android machines with pre-defined behaviors (made with Frida) for Cyber Range environments.
 - [rekit](https://github.com/b-erdem/rekit) - Reverse engineering toolkit for mobile APIs. Captures Android HTTP traffic via Frida hooks (OkHttp, Dio, URLConnection, WebView) above TLS without proxy setup, outputs HAR files, and includes tools for endpoint scanning, TLS fingerprint testing, and API client generation.
+- [frida-hmos](https://github.com/hx1997/frida-hmos) - Frida port for HarmonyOS with frida-server and Gadget builds for ARM64 and x86_64.
 
 <a name="talks-and-papers" />
 
